@@ -12,26 +12,25 @@ export const Navbar = () => {
       <nav className="bg-white/60 backdrop-blur-xl border border-white/40 shadow-[0_10px_30px_rgba(0,0,0,0.08)] rounded-full px-4 md:px-8 py-1.5 transition-all duration-300">
         <div className="flex justify-between items-center h-10 md:h-12">
           <div className="flex items-center gap-2">
-            <a href="#home" onClick={closeMenu} className="font-black text-base md:text-lg tracking-tighter text-slate-900 font-display">ToDesktop</a>
+            <a href="#home" onClick={closeMenu} className="font-black text-base md:text-lg tracking-tighter text-slate-900 font-display">Subbie</a>
           </div>
-          
+
           <div className="hidden md:flex items-center space-x-1 text-sm font-semibold text-slate-600">
             <a href="#features" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">Features</a>
             <a href="#pricing" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">Pricing</a>
             <a href="#faq" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">FAQ</a>
-            <a href="#changelog" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">Changelog</a>
-            <a href="#blog" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">Blog</a>
+            <a href="#insights" className="px-3 py-1.5 hover:text-slate-900 hover:bg-slate-100/50 rounded-full transition-all text-xs lg:text-sm">Insights</a>
           </div>
 
           <div className="hidden md:block">
             <button className="px-5 py-2 text-[10px] font-black uppercase tracking-widest text-white bg-slate-900 rounded-full hover:bg-slate-800 transition-all shadow-md active:scale-95">
-              Start trial
+              Start Free
             </button>
           </div>
 
           <div className="md:hidden">
-            <button 
-              onClick={toggleMenu} 
+            <button
+              onClick={toggleMenu}
               className="p-1.5 text-slate-600 hover:text-slate-900 bg-slate-100/50 rounded-full transition-colors"
               aria-label="Toggle menu"
             >
@@ -46,9 +45,10 @@ export const Navbar = () => {
             <a href="#features" onClick={closeMenu} className="block py-2 px-4 text-slate-600 font-bold hover:bg-slate-100/50 rounded-full transition-colors text-sm">Features</a>
             <a href="#pricing" onClick={closeMenu} className="block py-2 px-4 text-slate-600 font-bold hover:bg-slate-100/50 rounded-full transition-colors text-sm">Pricing</a>
             <a href="#faq" onClick={closeMenu} className="block py-2 px-4 text-slate-600 font-bold hover:bg-slate-100/50 rounded-full transition-colors text-sm">FAQ</a>
+            <a href="#insights" onClick={closeMenu} className="block py-2 px-4 text-slate-600 font-bold hover:bg-slate-100/50 rounded-full transition-colors text-sm">Insights</a>
             <hr className="border-slate-200/50 my-1.5 mx-4" />
             <button className="w-full py-3 text-[10px] font-black uppercase tracking-widest text-white bg-slate-900 rounded-full shadow-md active:scale-[0.98] transition-transform">
-              Start trial
+              Start Free
             </button>
           </div>
         </div>
